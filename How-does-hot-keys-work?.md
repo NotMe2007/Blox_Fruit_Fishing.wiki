@@ -17,7 +17,7 @@ You can only use **numpad keys** (num 0 through num 9) to avoid conflicts with i
 
 - `num 0`, `num 1`, `num 2`, `num 3`, `num 4`, `num 5`, `num 6`, `num 7`, `num 8`, `num 9`
 
-### What is num?
+### What is num/number pad?
 
 Num is the number pad on the right side of your keyboard![alt](https://www.google.com/url?sa=i&url=https%3A%2F%2Fkeebsforall.com%2Fproducts%2Ffreebird-numpad-pro&psig=AOvVaw0pQOoVu7KmpmrQqXZGh_UM&ust=1759247718720000&source=images&cd=vfe&opi=89978449&ved=2ahUKEwiVh4XMqv6PAxVEc0EAHYTYJgsQjRx6BAgAEBo)
 ### Modifiers
